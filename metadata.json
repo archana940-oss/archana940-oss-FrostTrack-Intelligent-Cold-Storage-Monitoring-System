@@ -1,0 +1,8 @@
+{
+  "name": "Frost Track",
+  "description": "A high-precision environmental monitoring dashboard for cold storage facilities featuring real-time data visualization, alert management, and automated reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
